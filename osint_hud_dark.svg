@@ -35,7 +35,7 @@
   <text x="42" y="28" fill="#f0f6fc" font-size="11.5" font-weight="800" class="mono">OSINT // MACRO &amp; GEOPOLITICAL SIGNAL HUD</text>
   <rect x="380" y="14" width="112" height="18" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
   <text x="436" y="27" text-anchor="middle" fill="#3fb950" font-size="9.5" font-weight="700" class="mono">HUD: LIVE</text>
-  <text x="900" y="28" text-anchor="end" fill="#6e7681" font-size="9.5" class="mono">FEEDS: SPX · GOLD · BTC · GITHUB  //  2026-11-29 05:56 UTC</text>
+  <text x="900" y="28" text-anchor="end" fill="#6e7681" font-size="9.5" class="mono">FEEDS: SPX · GOLD · BTC · GITHUB  //  2026-11-29 15:16 UTC</text>
 
   <!-- Left Tactical Radar Panel -->
   <rect x="20" y="42" width="166" height="126" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -80,14 +80,14 @@
   <text x="570.0" y="61" fill="#f0f6fc" font-size="11.5" font-weight="800" class="mono">BTC-USD</text>
   <text x="708.0" y="61" text-anchor="end" fill="#6e7681" font-size="9" class="mono">BITCOIN</text>
   <line x1="570.0" y1="69" x2="708.0" y2="69" stroke="#21262d" stroke-width="1"/>
-  <text x="570.0" y="93" fill="#f0f6fc" font-size="16" font-weight="800" class="mono">$59,498</text>
-  <text x="570.0" y="112" fill="#f85149" font-size="11" font-weight="700" class="mono">-0.62%</text>
-  <path d="M 570.0 130.0 C 572.6 134.0, 580.2 151.7, 585.3 154.0 C 590.4 156.3, 595.6 147.0, 600.7 144.0 C 605.8 140.9, 610.9 137.2, 616.0 135.7 C 621.1 134.3, 626.2 133.5, 631.3 135.3 C 636.4 137.2, 641.6 145.6, 646.7 146.7 C 651.8 147.7, 656.9 142.7, 662.0 141.8 C 667.1 140.8, 672.2 140.2, 677.3 140.9 C 682.4 141.5, 687.6 144.5, 692.7 145.7 C 697.8 147.0, 705.4 148.1, 708.0 148.6 L 708.0 156.0 L 570.0 156.0 Z" fill="url(#gradBtc)"/><path d="M 570.0 130.0 C 572.6 134.0, 580.2 151.7, 585.3 154.0 C 590.4 156.3, 595.6 147.0, 600.7 144.0 C 605.8 140.9, 610.9 137.2, 616.0 135.7 C 621.1 134.3, 626.2 133.5, 631.3 135.3 C 636.4 137.2, 641.6 145.6, 646.7 146.7 C 651.8 147.7, 656.9 142.7, 662.0 141.8 C 667.1 140.8, 672.2 140.2, 677.3 140.9 C 682.4 141.5, 687.6 144.5, 692.7 145.7 C 697.8 147.0, 705.4 148.1, 708.0 148.6" fill="none" stroke="#f85149" stroke-width="1.7" stroke-linecap="round"/><circle cx="708.0" cy="148.6" r="2.3" fill="#f85149"/>
+  <text x="570.0" y="93" fill="#f0f6fc" font-size="16" font-weight="800" class="mono">$59,829</text>
+  <text x="570.0" y="112" fill="#3fb950" font-size="11" font-weight="700" class="mono">+0.86%</text>
+  <path d="M 570.0 154.0 C 572.6 151.9, 580.2 145.0, 585.3 141.1 C 590.4 137.2, 595.6 132.3, 600.7 130.5 C 605.8 128.6, 610.9 127.7, 616.0 130.0 C 621.1 132.3, 626.2 143.2, 631.3 144.6 C 636.4 145.9, 641.6 139.5, 646.7 138.3 C 651.8 137.0, 656.9 136.3, 662.0 137.1 C 667.1 138.0, 672.2 141.4, 677.3 143.4 C 682.4 145.3, 687.6 148.7, 692.7 148.8 C 697.8 148.9, 705.4 144.6, 708.0 143.7 L 708.0 156.0 L 570.0 156.0 Z" fill="url(#gradBtc)"/><path d="M 570.0 154.0 C 572.6 151.9, 580.2 145.0, 585.3 141.1 C 590.4 137.2, 595.6 132.3, 600.7 130.5 C 605.8 128.6, 610.9 127.7, 616.0 130.0 C 621.1 132.3, 626.2 143.2, 631.3 144.6 C 636.4 145.9, 641.6 139.5, 646.7 138.3 C 651.8 137.0, 656.9 136.3, 662.0 137.1 C 667.1 138.0, 672.2 141.4, 677.3 143.4 C 682.4 145.3, 687.6 148.7, 692.7 148.8 C 697.8 148.9, 705.4 144.6, 708.0 143.7" fill="none" stroke="#3fb950" stroke-width="1.7" stroke-linecap="round"/><circle cx="708.0" cy="143.7" r="2.3" fill="#3fb950"/>
   <rect x="734" y="42" width="166" height="126" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="748" y="61" fill="#f0f6fc" font-size="11.5" font-weight="800" class="mono">$KHALID</text>
   <text x="886" y="61" text-anchor="end" fill="#6e7681" font-size="9" class="mono">7D PULSE</text>
   <line x1="748" y1="69" x2="886" y2="69" stroke="#21262d" stroke-width="1"/>
-  <text x="748" y="93" fill="#f0f6fc" font-size="16" font-weight="800" class="mono">+48 CMTS</text>
+  <text x="748" y="93" fill="#f0f6fc" font-size="16" font-weight="800" class="mono">+56 CMTS</text>
   <text x="748" y="112" fill="#3fb950" font-size="11" font-weight="700" class="mono">STREAK: 3D</text>
-  <path d="M 748.0 149.2 C 751.8 150.0, 763.3 153.2, 771.0 154.0 C 778.7 154.8, 786.3 156.7, 794.0 154.0 C 801.7 151.3, 809.3 141.7, 817.0 137.7 C 824.7 133.7, 832.3 127.4, 840.0 130.0 C 847.7 132.6, 855.3 149.0, 863.0 153.0 C 870.7 157.0, 882.2 153.8, 886.0 154.0 L 886.0 156.0 L 748.0 156.0 Z" fill="url(#gradCode)"/><path d="M 748.0 149.2 C 751.8 150.0, 763.3 153.2, 771.0 154.0 C 778.7 154.8, 786.3 156.7, 794.0 154.0 C 801.7 151.3, 809.3 141.7, 817.0 137.7 C 824.7 133.7, 832.3 127.4, 840.0 130.0 C 847.7 132.6, 855.3 149.0, 863.0 153.0 C 870.7 157.0, 882.2 153.8, 886.0 154.0" fill="none" stroke="#7c6ef6" stroke-width="1.7" stroke-linecap="round"/><circle cx="886.0" cy="154.0" r="2.3" fill="#7c6ef6"/>
+  <path d="M 748.0 149.2 C 751.8 150.0, 763.3 153.2, 771.0 154.0 C 778.7 154.8, 786.3 156.7, 794.0 154.0 C 801.7 151.3, 809.3 141.7, 817.0 137.7 C 824.7 133.7, 832.3 128.7, 840.0 130.0 C 847.7 131.3, 855.3 141.4, 863.0 145.4 C 870.7 149.4, 882.2 152.6, 886.0 154.0 L 886.0 156.0 L 748.0 156.0 Z" fill="url(#gradCode)"/><path d="M 748.0 149.2 C 751.8 150.0, 763.3 153.2, 771.0 154.0 C 778.7 154.8, 786.3 156.7, 794.0 154.0 C 801.7 151.3, 809.3 141.7, 817.0 137.7 C 824.7 133.7, 832.3 128.7, 840.0 130.0 C 847.7 131.3, 855.3 141.4, 863.0 145.4 C 870.7 149.4, 882.2 152.6, 886.0 154.0" fill="none" stroke="#7c6ef6" stroke-width="1.7" stroke-linecap="round"/><circle cx="886.0" cy="154.0" r="2.3" fill="#7c6ef6"/>
 </svg>

@@ -64,35 +64,35 @@
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/abqaiq-refinery-drone-strike-jizan-shutdown">
-        🤖 Abqaiq Refinery Strike: Jizan Shutdown
+      <a href="https://khalidnaami.com/blog/june-jobs-report-payback-labor-market-cracks">
+        📈 June Jobs Report: The Labor Market Cracks Under Payback
       </a>
     </td>
-    <td>Jul 31, 2026</td>
+    <td>Jul 6, 2026</td>
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/abu-dhabi-secrets-leak-uae-covert-military-support-israel-yemen-eritrea">
-        🌍 UAE Covert Support for Israel: Leaked Secrets
+      <a href="https://khalidnaami.com/blog/ecb-policy-mistake-european-banks-buy-safety">
+        📈 ECB Policy Mistake: Why European Banks Buy Safety
       </a>
     </td>
-    <td>Jul 31, 2026</td>
+    <td>Jul 6, 2026</td>
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/al-biyadah-clashes-death-captain-maoz-israel-recanati-golani">
-        🤖 Biyadah Battle: Captain Recanati Killed
+      <a href="https://khalidnaami.com/blog/credit-cycle-turn-downswing">
+        📈 The Credit Cycle: Where Are We in the Downswing?
       </a>
     </td>
-    <td>Jul 31, 2026</td>
+    <td>Jul 6, 2026</td>
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/alexander-dugin-clash-of-civilizations-russia-iran-china-axis">
-        📄 The Clash of Civilizations: Dugin&#x27;s Stance
+      <a href="https://khalidnaami.com/blog/bond-yields-rise-fed-policy-mistake">
+        📈 Bond Yields Rise: Why the Fed Is Making a Mistake
       </a>
     </td>
-    <td>Jul 31, 2026</td>
+    <td>Jul 6, 2026</td>
   </tr>
 </table>
 <!-- BLOG-POST-LIST:END -->

@@ -64,16 +64,8 @@
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/june-jobs-report-payback-labor-market-cracks">
-        📈 June Jobs Report: The Labor Market Cracks Under Payback
-      </a>
-    </td>
-    <td>Jul 6, 2026</td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://khalidnaami.com/blog/ecb-policy-mistake-european-banks-buy-safety">
-        📈 ECB Policy Mistake: Why European Banks Buy Safety
+      <a href="https://khalidnaami.com/blog/bond-yields-rise-fed-policy-mistake">
+        📈 Bond Yields Rise: Why the Fed Is Making a Mistake
       </a>
     </td>
     <td>Jul 6, 2026</td>
@@ -88,8 +80,16 @@
   </tr>
   <tr>
     <td>
-      <a href="https://khalidnaami.com/blog/bond-yields-rise-fed-policy-mistake">
-        📈 Bond Yields Rise: Why the Fed Is Making a Mistake
+      <a href="https://khalidnaami.com/blog/ecb-policy-mistake-european-banks-buy-safety">
+        📈 ECB Policy Mistake: Why European Banks Buy Safety
+      </a>
+    </td>
+    <td>Jul 6, 2026</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://khalidnaami.com/blog/june-jobs-report-payback-labor-market-cracks">
+        📈 June Jobs Report: The Labor Market Cracks Under Payback
       </a>
     </td>
     <td>Jul 6, 2026</td>

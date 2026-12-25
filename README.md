@@ -40,7 +40,7 @@
 - 🔭 Building **[KRONVEX](https://kronvex.org)** — cross-platform apps, market intelligence (including **Dashboard Options** — GEX tracking, 3D volatility surfaces & institutional flow data) & mission-critical AI
 - 📊 Expert in **Quantitative Finance**, **Options Greeks**, and **Financial AI systems**
 - 🌍 Strategic analyst specializing in **Geopolitics** and **Global Macroeconomics** (OSINT)
-- 💬 Ask me about **Python, JavaScript, Options Data, Market Microstructure, Rust, React**
+- 💬 Ask me about **Python, JavaScript, Options Data, Market Microstructure, Rust, Go, React**
 - 🌐 Websites: **[khalidnaami.com](https://khalidnaami.com)** · **[kronvex.org](https://kronvex.org)**
 - 📫 Reach me: **research@khalidnaami.com** · **research@kronvex.org**
 - 🗣️ Languages: **Arabic · English · French**
@@ -141,6 +141,7 @@
 <h4 align="center">⚙️ Systems, JVM & Mobile</h4>
 <p align="center">
   <a href="https://www.rust-lang.org" target="_blank"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="45" height="45"/></a>
+  <a href="https://go.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="45" height="45"/></a>
   <a href="https://www.java.com" target="_blank"><img src="https://skillicons.dev/icons?i=java" alt="Java" width="45" height="45"/></a>
   <a href="https://flutter.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="45" height="45"/></a>
 </p>

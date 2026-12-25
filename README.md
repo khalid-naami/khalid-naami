@@ -6,14 +6,12 @@
   <a href="https://khalidnaami.com" target="_blank">
     <img src="https://img.shields.io/badge/Personal%20Site-khalidnaami.com-6A5ACD?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Company-Dashboard%20Options-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=6A5ACD" />
+  <a href="https://kronvex.org" target="_blank">
+    <img src="https://img.shields.io/badge/Company-KRONVEX-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=6A5ACD" />
+  </a>
   <a href="mailto:research@khalidnaami.com">
     <img src="https://img.shields.io/badge/Email-research@khalidnaami.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  ⚠️ <i><b>Notice:</b> The <b>Dashboard Options</b> project has been discontinued due to server costs and lack of an investor/funding.</i>
 </p>
 
 <p align="center">
@@ -33,20 +31,18 @@
   </picture>
 </p>
 
-## 🏢 About Me & Dashboard Options
+## 🏢 About Me & KRONVEX
 
-**Founder of the Dashboard Options project** — a professional-grade quantitative analytics platform that strips away market noise and reveals **real-time institutional options flow**.
-
-⚠️ **Notice:** *The **Dashboard Options** project has been discontinued due to server costs and lack of an investor/funding.*
+**Founder of [KRONVEX](https://kronvex.org)** — an independent software engineering and applied intelligence organization building **cross-platform apps**, **market intelligence**, and **mission-critical AI** (with **Dashboard Options** evolving as part of the KRONVEX product suite).
 
 > *"The market is a machine for turning noise into signal — if you have the right decoder."* — Khalid Naami
 
-- 🔭 Building **Dashboard Options** — GEX tracking, 3D volatility surfaces & institutional flow data
+- 🔭 Building **[KRONVEX](https://kronvex.org)** — cross-platform apps, market intelligence (including **Dashboard Options** — GEX tracking, 3D volatility surfaces & institutional flow data) & mission-critical AI
 - 📊 Expert in **Quantitative Finance**, **Options Greeks**, and **Financial AI systems**
 - 🌍 Strategic analyst specializing in **Geopolitics** and **Global Macroeconomics** (OSINT)
 - 💬 Ask me about **Python, JavaScript, Options Data, Market Microstructure, Rust, React**
-- 🌐 Personal site: **[khalidnaami.com](https://khalidnaami.com)**
-- 📫 Reach me: **research@khalidnaami.com**
+- 🌐 Websites: **[khalidnaami.com](https://khalidnaami.com)** · **[kronvex.org](https://kronvex.org)**
+- 📫 Reach me: **research@khalidnaami.com** · **research@kronvex.org**
 - 🗣️ Languages: **Arabic · English · French**
 - 🎓 Education: **Business Administration · Software Engineering · Data Analysis**
 

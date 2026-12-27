@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Khalid+Naami;Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&pause=1000&color=6A5ACD&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Khalid+Naami;Founder+%26+CEO+of+KRONVEX;Software+%26+AI+Engineer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Personal%20Site-khalidnaami.com-6A5ACD?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://kronvex.org" target="_blank">
-    <img src="https://img.shields.io/badge/Company-KRONVEX-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=6A5ACD" />
+    <img src="https://img.shields.io/badge/Founder%20%26%20CEO-KRONVEX-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:research@khalidnaami.com">
     <img src="https://img.shields.io/badge/Email-research@khalidnaami.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -15,8 +15,14 @@
 </p>
 
 <p align="center">
-  <a href="https://twitter.com/khalidnaami0" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-@khalidnaami0-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+  <a href="https://www.linkedin.com/in/khalid-naami/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Khalid%20Naami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/company/kronvex-org/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-KRONVEX-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/khalidnaami0" target="_blank">
+    <img src="https://img.shields.io/badge/X-@khalidnaami0-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
 
@@ -33,18 +39,18 @@
 
 ## 🏢 About Me & KRONVEX
 
-**Founder of [KRONVEX](https://kronvex.org)** — an independent software engineering and applied intelligence organization building **cross-platform apps**, **market intelligence**, and **mission-critical AI** (with **Dashboard Options** evolving as part of the KRONVEX product suite).
+**Founder & CEO of [KRONVEX](https://kronvex.org)** — building cross-platform apps, market intelligence systems, and mission-critical local-first AI to solve complex real-world problems.
 
-> *"The market is a machine for turning noise into signal — if you have the right decoder."* — Khalid Naami
+> *"He who owns the data, owns the market."* — Khalid Naami
 
-- 🔭 Building **[KRONVEX](https://kronvex.org)** — cross-platform apps, market intelligence (including **Dashboard Options** — GEX tracking, 3D volatility surfaces & institutional flow data) & mission-critical AI
-- 📊 Expert in **Quantitative Finance**, **Options Greeks**, and **Financial AI systems**
-- 🌍 Strategic analyst specializing in **Geopolitics** and **Global Macroeconomics** (OSINT)
-- 💬 Ask me about **Python, JavaScript, Options Data, Market Microstructure, Rust, Go, React**
-- 🌐 Websites: **[khalidnaami.com](https://khalidnaami.com)** · **[kronvex.org](https://kronvex.org)**
-- 📫 Reach me: **research@khalidnaami.com** · **research@kronvex.org**
+- 🚀 Leading **[KRONVEX](https://kronvex.org)** ([GitHub](https://github.com/KRONVEX) · [LinkedIn](https://www.linkedin.com/company/kronvex-org/)) — Cross-Platform Apps, Market Intelligence & Local-First AI (WebGPU/ONNX, GGUF, MCP, CLIs)
+- 📊 Research & engineering in **Quantitative Finance**, **Data Engineering**, **Local-First AI**, and **Global Macroeconomics**
+- 💻 Languages & stack: **Python, TypeScript/JavaScript, Rust, Go, React, Node.js, Polars**
+- 🌐 Personal site: **[khalidnaami.com](https://khalidnaami.com)** · MCP: `https://mcp.khalidnaami.com/mcp` · CLI: `khalidnaami` (`kn`)
+- 🔗 LinkedIn: **[linkedin.com/in/khalid-naami](https://www.linkedin.com/in/khalid-naami/)** · X: **[@khalidnaami0](https://x.com/khalidnaami0)**
+- 📫 Reach me: **research@khalidnaami.com** · Company: **research@kronvex.org**
 - 🗣️ Languages: **Arabic · English · French**
-- 🎓 Education: **Business Administration · Software Engineering · Data Analysis**
+- 🎓 Education: **Business Administration · Big Data Science · Software Engineering**
 
 ---
 
@@ -141,7 +147,7 @@
 <h4 align="center">⚙️ Systems, JVM & Mobile</h4>
 <p align="center">
   <a href="https://www.rust-lang.org" target="_blank"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="45" height="45"/></a>
-  <a href="https://go.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="45" height="45"/></a>
+  <a href="https://go.dev" target="_blank"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="45" height="45"/></a>
   <a href="https://www.java.com" target="_blank"><img src="https://skillicons.dev/icons?i=java" alt="Java" width="45" height="45"/></a>
   <a href="https://flutter.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="45" height="45"/></a>
 </p>

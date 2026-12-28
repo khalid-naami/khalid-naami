@@ -43,7 +43,8 @@
 
 > *"He who owns the data, owns the market."* — Khalid Naami
 
-- 🚀 Leading **[KRONVEX](https://kronvex.org)** ([GitHub](https://github.com/KRONVEX) · [LinkedIn](https://www.linkedin.com/company/kronvex-org/)) — Cross-Platform Apps, Market Intelligence & Local-First AI (WebGPU/ONNX, GGUF, MCP, CLIs)
+- 🚀 Leading **[KRONVEX](https://kronvex.org)** ([GitHub](https://github.com/KRONVEX) · [LinkedIn](https://www.linkedin.com/company/kronvex-org/)) — parent company for Cross-Platform Apps, Market Intelligence & Local-First AI (WebGPU/ONNX, GGUF, MCP, CLIs)
+- 📈 Flagship Product: **Dashboard Options v3** (`dashboardoptions.com` — *domain reserved; 32/32 modules built locally, pending cloud launch*) — 32-module Rust & Go institutional options intelligence terminal (US & Crypto Dealer GEX, 3D Surfaces, MENA Geopolitics, zero-LLM-cost **Mr. Shark AI**, Code-Mode MCP `-98.6%` tokens, 6-lang RTL)
 - 📊 Research & engineering in **Quantitative Finance**, **Data Engineering**, **Local-First AI**, and **Global Macroeconomics**
 - 💻 Languages & stack: **Python, TypeScript/JavaScript, Rust, Go, React, Node.js, Polars**
 - 🌐 Personal site: **[khalidnaami.com](https://khalidnaami.com)** · MCP: `https://mcp.khalidnaami.com/mcp` · CLI: `khalidnaami` (`kn`)

@@ -27,6 +27,21 @@
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/@khalid-naami" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-@khalid--naami-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/khalid.naami/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@khalid.naami-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@khalidnaami7" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-@khalidnaami7-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://share.streamlit.io/user/khalidnaami3-wq" target="_blank">
+    <img src="https://img.shields.io/badge/Streamlit-Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=khalid-naami&label=Profile%20Views&color=6A5ACD&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -48,7 +63,7 @@
 - 📊 Research & engineering in **Quantitative Finance**, **Data Engineering**, **Local-First AI**, and **Global Macroeconomics**
 - 💻 Languages & stack: **Python, TypeScript/JavaScript, Rust, Go, React, Node.js, Polars**
 - 🌐 Personal site: **[khalidnaami.com](https://khalidnaami.com)** · MCP: `https://mcp.khalidnaami.com/mcp` · CLI: `khalidnaami` (`kn`)
-- 🔗 LinkedIn: **[linkedin.com/in/khalid-naami](https://www.linkedin.com/in/khalid-naami/)** · X: **[@khalidnaami0](https://x.com/khalidnaami0)**
+- 🔗 Socials: **[LinkedIn](https://www.linkedin.com/in/khalid-naami/)** · **[X (@khalidnaami0)](https://x.com/khalidnaami0)** · **[YouTube (@khalid-naami)](https://www.youtube.com/@khalid-naami)** · **[Instagram (@khalid.naami)](https://www.instagram.com/khalid.naami/)** · **[TikTok (@khalidnaami7)](https://www.tiktok.com/@khalidnaami7)** · **[Streamlit](https://share.streamlit.io/user/khalidnaami3-wq)**
 - 📫 Reach me: **research@khalidnaami.com** · Company: **research@kronvex.org**
 - 🗣️ Languages: **Arabic · English · French**
 - 🎓 Education: **Business Administration · Big Data Science · Software Engineering**
